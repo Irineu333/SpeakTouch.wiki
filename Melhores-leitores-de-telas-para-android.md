@@ -20,3 +20,5 @@ Exclusivo de dispositivos Huawei, mas o apk pode ser baixado na internet. <br>
 
 ### Speak Touch
 Uma alternativa **open source** ao **Talkback** e **Jieshou**.
+
+[Download APKs](https://github.com/Irineu333/SpeakTouch/releases)
