@@ -8,7 +8,7 @@ Encontrado apenas em dispositivos Samsung, é semelhante ao [talkback da google]
 
 [Instalar pela Galaxy Store](https://galaxystore.samsung.com/prepost/000005296612)
 
-## Jieshuo
+## Jieshuo (Commentary)
 Uma alternativa chinesa ao **Talkback**, mais simples e prático. <br>
 
 [Download APK](https://www.ciata.org.br/download-jieshuo)
