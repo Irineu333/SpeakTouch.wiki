@@ -1,8 +1,8 @@
 ## TalkBack by Google
 The most popular - it's standard on most android devices.<br>
 
-[Install via PlayStore](https://play.google.com/store/apps/details?id=com.google.android.marvin.talkback)
-[Install via F-Droid](https://f-droid.org/packages/com.android.talkback/)
+* [Install via PlayStore](https://play.google.com/store/apps/details?id=com.google.android.marvin.talkback)
+* [Install via F-Droid](https://f-droid.org/packages/com.android.talkback/)
 
 ## Talkback by Samsung
 Found only on Samsung devices, it's similar to [Google TalkBack](#talkback-by-google).<br>
