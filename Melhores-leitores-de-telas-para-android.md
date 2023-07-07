@@ -11,7 +11,7 @@ Encontrado apenas em dispositivos Samsung, é semelhante ao [talkback da google]
 ## Jieshuo (Commentary)
 Uma alternativa chinesa ao **Talkback**, mais simples e prático. <br>
 
-[Download APK](https://www.ciata.org.br/download-jieshuo)
+[Download APKs](https://github.com/nirenr/jieshuo/releases)
 
 ## Screen Reader (Huawei)
 Exclusivo de dispositivos Huawei, mas o apk pode ser baixado na internet. <br>
