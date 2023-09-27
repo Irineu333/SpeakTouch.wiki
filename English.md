@@ -1,0 +1,1 @@
+- [Best screen readers for android](https://github.com/Irineu333/SpeakTouch/wiki/Best-screen-readers-for-android)
