@@ -1,7 +1,7 @@
 ## TalkBack da Google
 O mais popular e com mais funcionalidades, é padrão na maioria dos dispositivos android. <br>
 
-[Instalar pela PlayStore](https://play.google.com/store/apps/details?id=com.google.android.marvin.talkback)
+[Instalar pela PlayStore](https://play.google.com/store/apps/details?id=com.google.android.marvin.talkback) <br/>
 [Instalar pela F-Droid](https://f-droid.org/packages/com.android.talkback/)
 
 ## Talkback da Samsung
