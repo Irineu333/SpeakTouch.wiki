@@ -1,1 +1,2 @@
-Welcome to the SpeakTouch wiki!
+- [Wiki - English](https://github.com/Irineu333/SpeakTouch/wiki/Wiki-%E2%80%90-English)
+- [Wiki - Português](https://github.com/Irineu333/SpeakTouch/wiki/Wiki-%E2%80%90-Portugu%C3%AAs)
