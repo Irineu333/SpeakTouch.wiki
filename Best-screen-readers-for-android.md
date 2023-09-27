@@ -23,6 +23,3 @@ Exclusive for Huawei devices, but APK can be downloaded from the internet.<br>
 An **open source** alternative to [TalkBack](#talkback-by-google) and [Jieshuo](#jieshuo-commentary).
 
 [Download APKs](https://github.com/Irineu333/SpeakTouch/releases)
-
-## Contribute
-[Contribute to this list by participating in the dedicated discussion thread](https://github.com/Irineu333/SpeakTouch/discussions/6).
