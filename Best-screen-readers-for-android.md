@@ -14,11 +14,6 @@ A Chinese (but multi-language) alternative to [TalkBack](#talkback-by-google). S
 
 [Download APKs](https://github.com/nirenr/jieshuo/releases)
 
-## Screen Reader (Huawei)
-Exclusive for Huawei devices, but APK can be downloaded from the internet.<br>
-
-[Download APK](https://screenreader.en.uptodown.com/android)
-
 ## SpeakTouch
 An **open source** alternative to [TalkBack](#talkback-by-google) and [Jieshuo](#jieshuo-commentary).
 
