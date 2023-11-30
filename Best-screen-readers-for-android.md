@@ -20,7 +20,7 @@ An **open-source** alternative to [TalkBack](#talkback-by-google) and [Jieshuo](
 [Download APKs](https://github.com/Irineu333/SpeakTouch/releases)
 
 ## Prudence Screen Reader
-Claims to be a "new-generation screen reader" and "more responsive TalkBack.”
+Claims to be a "new-generation screen reader" and "more responsive TalkBack".
 
 * [Home page (contains also direct APK download links)](http://www.appshubforvisuallyimpaired.com/)
 * [Install via Play Store](https://play.google.com/store/apps/details?id=com.prudence.reader)
