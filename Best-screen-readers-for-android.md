@@ -18,3 +18,9 @@ A Chinese (but multi-language) alternative to [TalkBack](#talkback-by-google). S
 An **open source** alternative to [TalkBack](#talkback-by-google) and [Jieshuo](#jieshuo-commentary).
 
 [Download APKs](https://github.com/Irineu333/SpeakTouch/releases)
+
+## Prudence Screen Reader
+Clames to be "next generation screen reader" and "more responsive Talkback”.
+
+* [Home page](http://www.appshubforvisuallyimpaired.com/)
+* [Install via PlayStore](https://play.google.com/store/apps/details?id=com.prudence.reader)
