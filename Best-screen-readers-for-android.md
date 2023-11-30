@@ -12,7 +12,7 @@ Found only on Samsung devices, it's similar to [Google TalkBack](#talkback-by-go
 ## Jieshuo (Commentary)
 A Chinese (but multi-language) alternative to [TalkBack](#talkback-by-google). Simpler, more practical and with the most functionality.<br>
 
-[Download APKs](https://github.com/nirenr/jieshuo/releases)
+[Download APKs](https://github.com/nirenr/jieshuo/releases/latest)
 
 ## SpeakTouch
 An **open source** alternative to [TalkBack](#talkback-by-google) and [Jieshuo](#jieshuo-commentary).
